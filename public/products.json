@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Classic Rectangular Noir",
+    "price": 500,
+    "imagePath": "/products/classic-black-rect.png",
+    "description": "Essential black rectangular frames designed for comfort and everyday professional style.",
+    "frameType": "Full Rim"
+  },
+  {
+    "id": 2,
+    "name": "Retro Round Midnight",
+    "price": 500,
+    "imagePath": "/products/retro-round-black.jpg",
+    "description": "Vintage-inspired round frames with a modern matte finish. Perfect for a scholarly look.",
+    "frameType": "Round"
+  },
+  {
+    "id": 3,
+    "name": "FlexLite Color Series",
+    "price": 500,
+    "imagePath": "/products/colorful-collection.png",
+    "description": "A versatile collection of lightweight frames in vibrant colors. Durability meets expression.",
+    "frameType": "Flexible"
+  },
+  {
+    "id": 4,
+    "name": "Royal Gold Aviator",
+    "price": 500,
+    "imagePath": "/products/gold-aviator-8k.png",
+    "description": "Exquisite 8k resolution gold-rimmed frames featuring premium polarized lenses.",
+    "frameType": "Aviator"
+  },
+  {
+    "id": 5,
+    "name": "Obsidian Stealth Pro",
+    "price": 500,
+    "imagePath": "/products/black-square-8k.png",
+    "description": "Architectural matte black frames crafted for unparalleled lightness and a bold profile.",
+    "frameType": "Square"
+  },
+  {
+    "id": 6,
+    "name": "Prism Glass Wayfarer",
+    "price": 500,
+    "imagePath": "/products/crystal-wayfarer-8k.png",
+    "description": "Ultra-clear crystal frames with adaptive blue-light filtration.",
+    "frameType": "Wayfarer"
+  },
+  {
+    "id": 7,
+    "name": "Minimalist Slate Square",
+    "price": 500,
+    "imagePath": "/products/classic-black-rect.png",
+    "description": "Clean lines and a slim profile for a modern, understated aesthetic.",
+    "frameType": "Full Rim"
+  },
+  {
+    "id": 8,
+    "name": "Academic Circle Frame",
+    "price": 500,
+    "imagePath": "/products/retro-round-black.jpg",
+    "description": "Traditional round spectacles updated with contemporary materials for all-day wear.",
+    "frameType": "Round"
+  },
+  {
+    "id": 9,
+    "name": "Golden Age Pilot",
+    "price": 500,
+    "imagePath": "/products/gold-aviator-8k.png",
+    "description": "A tribute to the classic pilot shape, rendered in high-polish gold finish.",
+    "frameType": "Aviator"
+  },
+  {
+    "id": 10,
+    "name": "Shadow Box Rectangle",
+    "price": 500,
+    "imagePath": "/products/black-square-8k.png",
+    "description": "Bold, thick-rimmed frames that make a statement while maintaining professional elegance.",
+    "frameType": "Square"
+  },
+  {
+    "id": 11,
+    "name": "Vincent Sunglass",
+    "price": 600,
+    "imagePath": "/products/vincent-sunglass.jpg",
+    "description": "Premium round sunglasses featuring a classic design for style and sun protection.",
+    "frameType": "Round"
+  }
+]
